@@ -1,0 +1,10 @@
+fastapi>=0.100
+uvicorn
+pandas
+openpyxl
+chardet
+openai
+python-multipart
+pydantic
+python-dotenv
+pytest
