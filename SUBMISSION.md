@@ -148,7 +148,7 @@ All prompts sent to Claude Code (claude-sonnet-4-6) during this session.
 
 ## 5. Screen recording (Loom walkthrough)
 
-**Link:** _(pendiente de grabar)_
+**Link:** [ _(Loom)_](https://www.loom.com/share/f65bffff9d24464098ba03e6a9b0f484)
 
 **Recording tool used:** Loom
 
